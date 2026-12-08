@@ -1,0 +1,5 @@
+node_modules/
+dist/
+hf-dataset/
+.DS_Store
+*.tgz

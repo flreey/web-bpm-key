@@ -1,0 +1,55 @@
+{
+  "name": "web-bpm-key",
+  "version": "0.1.0",
+  "description": "Zero-dependency musical BPM, key, Camelot wheel, and tap-tempo detection for the browser and Node.js (MIT).",
+  "license": "MIT",
+  "author": "RemoveVocals (https://removevocals.app)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "bpm",
+    "tempo",
+    "musical-key",
+    "key-detection",
+    "camelot-wheel",
+    "web-audio",
+    "audio-analysis",
+    "dsp",
+    "music-information-retrieval",
+    "typescript",
+    "zero-dependency",
+    "mit"
+  ],
+  "homepage": "https://removevocals.app/key-bpm-finder",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flreey/web-bpm-key.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flreey/web-bpm-key/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/index.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
