@@ -10,7 +10,7 @@ If you have ever tried adding **BPM (tempo)** and **musical key** detection to a
 1. **Upload the user's audio to a backend** running Python/librosa or FFmpeg — slow, expensive, and bad for privacy.
 2. **Ship a heavyweight WASM library like `essentia.js`** — great algorithms, but it comes with a multi-megabyte bundle and an **AGPL license** that does not fit cleanly into commercial or closed-source web apps.
 
-While building the free browser-based [BPM & Key Finder](https://removevocals.app/key-bpm-finder) at RemoveVocals, we decided to write a clean, self-contained DSP implementation in pure TypeScript with **zero dependencies**. We just open-sourced it under the **MIT license** as [`web-bpm-key`](https://github.com/flreey/web-bpm-key) (`npm install web-bpm-key`), along with a CC0 audio benchmark on Hugging Face ([`flreey/web-bpm-key-benchmark`](https://huggingface.co/datasets/flreey/web-bpm-key-benchmark)).
+While building the free browser-based [BPM & Key Finder](https://removevocals.app/key-bpm-finder) at RemoveVocals, we decided to write a clean, self-contained DSP implementation in pure TypeScript with **zero dependencies**. We just open-sourced it under the **MIT license** as [`web-bpm-key`](https://github.com/flreey/web-bpm-key) (`npm install github:flreey/web-bpm-key`), along with a CC0 audio benchmark on Hugging Face ([`flreey/web-bpm-key-benchmark`](https://huggingface.co/datasets/flreey/web-bpm-key-benchmark)).
 
 Here is how the math works and the three practical traps we had to solve so it behaves reliably on real songs.
 
@@ -91,8 +91,7 @@ The analysis yields to the event loop every 512 onset frames and 64 key frames, 
 
 ## Benchmark & Try It Live
 
-- **GitHub (MIT):** [github.com/flreey/web-bpm-key](https://github.com/flreey/web-bpm-key)
-- **npm:** `npm install web-bpm-key`
+- **GitHub (MIT):** [github.com/flreey/web-bpm-key](https://github.com/flreey/web-bpm-key) (`npm install github:flreey/web-bpm-key`)
 - **CC0 Benchmark Dataset (14 synthetic ground-truth tracks + 4 CC0 real songs):** [huggingface.co/datasets/flreey/web-bpm-key-benchmark](https://huggingface.co/datasets/flreey/web-bpm-key-benchmark)
 - **Try it in your browser (no install, no upload):** [removevocals.app/key-bpm-finder](https://removevocals.app/key-bpm-finder)
 
