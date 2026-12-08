@@ -3,7 +3,7 @@
 Zero-dependency musical **BPM**, **key**, **Camelot wheel**, and **tap-tempo** detection for the browser (Web Audio API) and Node.js — MIT licensed.
 
 **Live online tool:** [removevocals.app/key-bpm-finder](https://removevocals.app/key-bpm-finder) (runs this library locally in your browser; nothing is uploaded)  
-**Benchmark dataset (CC0 1.0):** [flreey/web-bpm-key-benchmark](https://huggingface.co/datasets/flreey/web-bpm-key-benchmark)
+**npm package:** [web-bpm-key](https://www.npmjs.com/package/web-bpm-key) · **Benchmark dataset (CC0 1.0):** [flreey/web-bpm-key-benchmark](https://huggingface.co/datasets/flreey/web-bpm-key-benchmark)
 
 ## Why this library exists
 
